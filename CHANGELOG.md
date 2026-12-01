@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-01
+
+### Changed
+
+- koonjs 2.3.0: Chrome 159, Firefox 161, Edge 158 and Brave 1.100, Akamai's
+  bm-verify page solved so the fetch gets the real page, and many fetches at
+  once faster with less memory. Without an OS, Chrome and Firefox now
+  impersonate the system the server runs on (Linux instead of Windows on Linux
+  and macOS).
+
 ## [1.1.4] - 2026-11-11
 
 ### Changed
