@@ -3,6 +3,9 @@
   "version": "1.1.6",
   "description": "MCP server that fetches web content with koonjs browser impersonation and gets past Cloudflare, Akamai and other bot detection",
   "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
   "bin": {
     "koon-mcp": "build/index.js"
   },
@@ -36,15 +39,15 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
     "@mozilla/readability": "^0.6.0",
-    "jsdom": "^26.0.0",
+    "jsdom": "^31.3.0",
     "koonjs": "^2.4.0",
     "turndown": "^7.2.0",
-    "unpdf": "^1.8.1",
-    "zod": "^3.25.0"
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^30.0.0",
     "@types/turndown": "^5.0.6",
-    "typescript": "^5.7.0"
+    "typescript": "^7.0.2"
   }
 }

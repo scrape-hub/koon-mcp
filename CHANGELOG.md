@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Needs Node.js 24.15 or newer, which jsdom 31 and unpdf 3 require.
+
+### Security
+
+- zod 4.6.7 instead of 3.25.76: zod up to 4.6.5 can run out of memory
+  validating a large array (GHSA-mrhx-c7xc-m3w5), and the MCP SDK uses it to
+  validate every message koon-mcp receives.
+
 ## [1.1.6] - 2026-12-17
 
 ### Changed
