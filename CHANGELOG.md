@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.6] - 2026-12-17
+
+### Changed
+
+- koonjs 2.4.0: Firefox 162, Edge 159 and Brave 1.101. Sites whose server
+  leaves an intermediate certificate out of its chain now load, a rejected
+  certificate says why (for example that it has expired), and challenge pages
+  on hosts with non-ASCII letters are cleared too.
+
 ## [1.1.5] - 2026-12-01
 
 ### Changed
