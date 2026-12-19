@@ -12,14 +12,16 @@ It is built on [koon](https://github.com/scrape-hub/koon), a browser-impersonati
 |---|---|---|
 | npm package page | 403 | 200 |
 | Medium article | 403 | 200 |
-| ACM Digital Library paper | 403 | 200 |
 | Science paper | 403 | 200 |
-| NEJM article | 403 | 200 |
+| The Lancet paper | 403 | 200 |
+| PNAS paper | 403 | 200 |
+| BMJ paper | 403 | 200 |
 | Wiley journal article | 403 | 200 |
 | Bloomberg | 403 | 200 |
-| Morningstar stock page | 403 | 200 |
-| Seeking Alpha stock page | 403 | 200 |
-| Google Scholar search | error page | results |
+| Washington Post | 403 | 200 |
+| Macrotrends revenue chart | 403 | 200 |
+| Indeed job search | 403 | 200 |
+| Discogs release | 403 | 200 |
 
 **PDFs Claude can actually read.** WebFetch hands its model the raw PDF bytes, and the answer is "compressed binary data". koon-mcp returns the text, page by page.
 
