@@ -7,19 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-19
+
 ### Added
 
 - koon-mcp is in the official MCP Registry as `io.github.scrape-hub/koon-mcp`.
 
 ### Changed
 
-- Needs Node.js 24.15 or newer, which jsdom 31 and unpdf 3 require.
+- Breaking: Node.js 18 and 20 are no longer supported. jsdom 31 needs at least
+  22.22.2 on Node 22, at least 24.15 on Node 24, or Node 26 and later.
 
 ### Security
 
-- zod 4.6.7 instead of 3.25.76: zod up to 4.6.5 can run out of memory
-  validating a large array (GHSA-mrhx-c7xc-m3w5), and the MCP SDK uses it to
-  validate every message koon-mcp receives.
+- zod 4.6.7, up from 3.25.76. Versions before 4.6.6 can run out of memory on a
+  large array (GHSA-mrhx-c7xc-m3w5), and the MCP SDK checks every message
+  koon-mcp receives with zod.
 
 ## [1.1.6] - 2026-12-17
 

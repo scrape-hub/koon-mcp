@@ -110,7 +110,7 @@ Claude calls `koon_fetch` with `url: "https://example.com/pricing"` and gets the
 
 ## Requirements
 
-- Node.js 24.15 or newer
+- Node.js 22 (22.22.2 or newer), 24 (24.15 or newer), or 26 and later
 - The koon native binaries come with `koonjs`, so there is nothing else to install.
 
 ## License

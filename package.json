@@ -1,11 +1,11 @@
 {
   "name": "koon-mcp",
-  "version": "1.1.6",
+  "version": "2.0.0",
   "mcpName": "io.github.scrape-hub/koon-mcp",
   "description": "MCP server that fetches web content with koonjs browser impersonation and gets past Cloudflare, Akamai and other bot detection",
   "type": "module",
   "engines": {
-    "node": ">=24.15.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "bin": {
     "koon-mcp": "build/index.js"
