@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- koon-mcp is in the official MCP Registry as `io.github.scrape-hub/koon-mcp`.
+
 ### Changed
 
 - Needs Node.js 24.15 or newer, which jsdom 31 and unpdf 3 require.

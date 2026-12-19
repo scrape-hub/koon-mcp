@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.scrape-hub/koon-mcp",
+  "title": "koon-mcp",
+  "description": "Web fetch with Chrome's TLS and HTTP/2 fingerprint. Pages come back as Markdown, PDFs as text.",
+  "repository": {
+    "url": "https://github.com/scrape-hub/koon-mcp",
+    "source": "github"
+  },
+  "version": "1.1.6",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "koon-mcp",
+      "version": "1.1.6",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KOON_MCP_PDF_DIR",
+          "description": "Folder for PDFs kept with `save` (default: pdf/ in the project folder)",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

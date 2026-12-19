@@ -48,3 +48,43 @@ jobs:
 
       - name: Publish
         run: npm publish --access public
+
+  publish-registry:
+    needs: publish-npm
+    runs-on: ubuntu-latest
+    # The registry grants io.github.scrape-hub/* to the OIDC token of this
+    # repository and checks mcpName in the published npm package.
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      PUBLISHER_VERSION: v1.8.40
+      PUBLISHER_SHA256: aa4fa3c2c7c29013e332b3d965e149ad77433bfb7d1c929236eca6220462b475
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: Set the package version in server.json
+        run: |
+          version=$(jq -r .version package.json)
+          jq --arg v "$version" '.version = $v | .packages[0].version = $v' server.json > server.tmp
+          mv server.tmp server.json
+
+      - name: Wait for the version on npm
+        timeout-minutes: 10
+        run: |
+          version=$(jq -r .version package.json)
+          until npm view "koon-mcp@$version" mcpName | grep -q .; do sleep 10; done
+
+      - name: Install mcp-publisher
+        run: |
+          archive=mcp-publisher_linux_amd64.tar.gz
+          curl -fsSLO "https://github.com/modelcontextprotocol/registry/releases/download/$PUBLISHER_VERSION/$archive"
+          echo "$PUBLISHER_SHA256  $archive" | sha256sum -c
+          tar xzf "$archive" mcp-publisher
+
+      - name: Publish to the MCP Registry
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
