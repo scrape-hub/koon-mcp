@@ -32,6 +32,12 @@ claude plugin marketplace add scrape-hub/koon-mcp
 claude plugin install koon-fetch@koon-marketplace
 ```
 
+## Try it on Glama
+
+[![scrape-hub/koon-mcp MCP server](https://glama.ai/mcp/servers/scrape-hub/koon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/scrape-hub/koon-mcp)
+
+The [Glama listing](https://glama.ai/mcp/servers/scrape-hub/koon-mcp) shows the `koon_fetch` tool and its quality score. You can also test the server online there with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Features
 
 - **Browser impersonation**: requests go out as the latest Chrome that koon knows, with its TLS, HTTP/2 and HTTP/3 fingerprint and the language of your system.
