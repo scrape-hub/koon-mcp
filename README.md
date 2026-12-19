@@ -32,6 +32,10 @@ claude plugin marketplace add scrape-hub/koon-mcp
 claude plugin install koon-fetch@koon-marketplace
 ```
 
+## Install in Claude Desktop
+
+Download [koon-mcp.mcpb](https://github.com/scrape-hub/koon-mcp/releases/latest/download/koon-mcp.mcpb) and open it with Claude Desktop on Windows or macOS. PDFs kept with `save` go to your Downloads folder.
+
 ## Try it on Glama
 
 [![scrape-hub/koon-mcp MCP server](https://glama.ai/mcp/servers/scrape-hub/koon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/scrape-hub/koon-mcp)

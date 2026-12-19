@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - koon-mcp is in the official MCP Registry as `io.github.scrape-hub/koon-mcp`.
+- `koon-mcp.mcpb` on the GitHub release installs koon-mcp in Claude Desktop on
+  Windows and macOS.
 
 ### Changed
 

@@ -1,0 +1,42 @@
+{
+  "manifest_version": "0.3",
+  "name": "koon-mcp",
+  "display_name": "koon-mcp",
+  "version": "0.0.0",
+  "description": "Web fetch with Chrome's TLS and HTTP/2 fingerprint. Pages come back as Markdown, PDFs as text.",
+  "author": {
+    "name": "scrape-hub",
+    "url": "https://github.com/scrape-hub"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scrape-hub/koon-mcp"
+  },
+  "homepage": "https://github.com/scrape-hub/koon-mcp#readme",
+  "support": "https://github.com/scrape-hub/koon-mcp/issues",
+  "license": "MIT",
+  "keywords": ["fetch", "web", "browser-impersonation", "cloudflare", "akamai", "pdf"],
+  "server": {
+    "type": "node",
+    "entry_point": "build/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/build/index.js"],
+      "env": {
+        "KOON_MCP_PDF_DIR": "~/Downloads"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "koon_fetch",
+      "description": "Fetches a URL as a browser would and returns the page as Markdown or the PDF as text"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32", "darwin"],
+    "runtimes": {
+      "node": ">=0.0.0"
+    }
+  }
+}
